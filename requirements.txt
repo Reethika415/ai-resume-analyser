@@ -1,0 +1,8 @@
+# Optional extras only — the core project runs on the Python 3 standard
+# library with no installation at all.
+#
+# pypdf   : read resume PDFs (analyser/text.py: read_document)
+# pymongo : save analysis results to MongoDB Atlas when MONGODB_URI is set
+#           (analyser/storage.py)
+pypdf>=4.0
+pymongo>=4.0
