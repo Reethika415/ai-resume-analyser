@@ -1,0 +1,19 @@
+Software Development Engineer Intern
+
+We are looking for a Software Development Engineer Intern to build backend
+services and data-driven features with our platform team in Bengaluru.
+
+Responsibilities:
+- Design and build REST APIs in Python using FastAPI or Flask.
+- Model data in PostgreSQL and MongoDB and write efficient SQL queries.
+- Deploy services on AWS using Docker and CI/CD pipelines.
+- Write unit testing suites and participate in code reviews using Git and GitHub.
+- Collaborate with frontend engineers working in React and TypeScript.
+- Contribute to machine learning features, including retrieval-augmented
+  generation (RAG) and vector search over product documents.
+
+Requirements:
+- Strong Python and data structures and algorithms fundamentals.
+- Experience with SQL, Git and Linux.
+- Familiarity with Docker, AWS and REST APIs.
+- Bonus: React, TypeScript, Kubernetes, Redis, system design.

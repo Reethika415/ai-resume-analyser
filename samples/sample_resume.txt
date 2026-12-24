@@ -1,0 +1,33 @@
+Ananya Sharma
+Bengaluru, Karnataka | ananya.sharma@example.com | +91 98765 43210
+GitHub: github.com/ananya-sharma-dev | LinkedIn: linkedin.com/in/ananya-sharma-dev
+
+EDUCATION
+B.E. Computer Science and Engineering, Example Institute of Technology, 2024-2028
+CGPA 8.6 / 10
+
+TECHNICAL SKILLS
+Languages: Python, C++, SQL, JavaScript
+Backend & Cloud: MySQL, MongoDB, Amazon Web Services (AWS), Machine Learning
+DevOps & Tools: Git, GitHub, Docker, Linux
+
+PROJECTS
+Medicine Expiry Tracker (Team Project, Team Lead) | Python, MySQL, AWS, Machine Learning
+- Led a team of 4 to build an inventory system managing 100+ medicine records
+  and tracking expiry dates with alerts.
+- Designed a relational database schema and optimised SQL queries, reducing
+  data retrieval time by approximately 30%.
+- Integrated a Random Forest model for expiry prediction and prepared the
+  application for AWS deployment.
+
+Campus Event Manager | Python, Flask, MongoDB
+- Built REST APIs for event registration used by 300+ students.
+- Implemented role-based access for organisers and participants.
+
+CERTIFICATIONS
+Building AI Agents with MongoDB | MongoDB | 2026
+Generative AI Learning Badges | Google Skills | 2026
+
+ACHIEVEMENTS
+- Internal round winner, Smart India Hackathon 2026.
+- Class Representative, 2025-Present.
