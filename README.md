@@ -1,29 +1,58 @@
-# AI Resume Analyser
+<div align="center">
 
-A transparent resume-vs-job-description matcher built with the **Python 3
-standard library only** — no `pip install` needed to run it.
+# 🤖📄 AI Resume Analyser
 
-Paste (or load) a resume and a job description, and it reports:
+### ✨ Know exactly how your resume matches a job — and why. ✨
 
-- a **score out of 100 with a full breakdown** (no black box),
-- **matched, missing and extra skills**, extracted against a taxonomy of
-  80 skills with aliases (so `JS`, `nodejs` and `Postgres` are understood),
-- **TF-IDF cosine similarity** between the two documents, implemented from
-  scratch,
-- detected **resume sections** and **contact details** (email, phone,
-  GitHub, LinkedIn),
-- concrete, honest **improvement suggestions**,
-- a **JSON report** for programmatic use.
+**A transparent resume-vs-job-description matcher built with the Python 3 standard library only.**
+No black box. No keyword stuffing. Every single point of your score, explained.
 
-## Why this project?
+<br>
 
-Students tailor resumes for every application, but most "ATS score" tools
-are opaque: they give a number with no explanation, which encourages
-keyword stuffing. This analyser takes the opposite approach — every point
-in the score is accounted for, missing skills are named, and the
-suggestions explicitly say to add only skills you can genuinely evidence.
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Dependencies](https://img.shields.io/badge/Dependencies-Zero-brightgreen?style=for-the-badge&logo=leaf&logoColor=white)
+![Tests](https://img.shields.io/badge/Tests-25%20Passing-success?style=for-the-badge&logo=checkmarx&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-Atlas%20Ready-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
 
-## Architecture
+<br>
+
+🎯 **Score Breakdown** &nbsp;•&nbsp; 🧩 **80-Skill Taxonomy** &nbsp;•&nbsp; 📐 **TF-IDF From Scratch** &nbsp;•&nbsp; 💡 **Honest Suggestions** &nbsp;•&nbsp; 🌐 **Web UI + CLI**
+
+</div>
+
+---
+
+## 🌟 What It Does
+
+Paste (or load) a **resume** and a **job description**, and get back:
+
+| 🔍 Feature | 💬 What You Get |
+|---|---|
+| 🎯 **Match Score** | A score out of **100** with a full, transparent breakdown |
+| 🧩 **Skill Extraction** | Matched ✅, missing ❌ and extra ⭐ skills from an **80-skill taxonomy** with aliases — `JS`, `nodejs` and `Postgres` are all understood |
+| 📐 **TF-IDF Similarity** | Cosine similarity between resume and JD, **implemented from scratch** — no scikit-learn |
+| 🗂️ **Section Detection** | Education, skills, projects, experience, certifications & more |
+| 📇 **Contact Check** | Email, phone, GitHub and LinkedIn detection |
+| 💡 **Suggestions** | Concrete, honest improvements — add only skills you can evidence |
+| 🧾 **JSON Report** | Machine-readable output for programmatic use |
+
+## 💭 Why This Project?
+
+> Students tailor resumes for every application, but most "ATS score" tools are opaque — a number with no explanation, which only encourages keyword stuffing.
+
+This analyser takes the opposite approach: **every point is accounted for**, missing skills are named, and the suggestions explicitly say to add only skills you can genuinely evidence. 🙌
+
+## ⚡ Score at a Glance
+
+```text
+🎯 Overall Score: 47.0 / 100        (sample files)
+   🧩 Skill Coverage    27.5 / 60   ██████████░░░░░░░░░░  46% of JD skills matched
+   📐 Text Similarity    4.5 / 25   ███░░░░░░░░░░░░░░░░░  TF-IDF cosine 0.180
+   ✅ Completeness      15.0 / 15   ████████████████████  All sections & contacts found
+```
+
+## 🏗️ Architecture
 
 ```
                  +----------------------+
@@ -47,7 +76,7 @@ suggestions explicitly say to add only skills you can genuinely evidence.
            human / JSON output      inline CSS, no frameworks)
 ```
 
-## How the scoring works
+## 🧮 How the Scoring Works
 
 ```
 score = 60 x skill_coverage + 25 x text_similarity + completeness (max 15)
@@ -66,11 +95,11 @@ score = 60 x skill_coverage + 25 x text_similarity + completeness (max 15)
   education section (2), skills section (2), projects section (3), and
   experience/certifications/achievements (2).
 
-## Quickstart
+## 🚀 Quickstart
 
 Requires Python 3.10+. No dependencies for the core.
 
-### Command line
+### 💻 Command Line
 
 ```bash
 python -m analyser.cli --resume samples/sample_resume.txt --jd samples/sample_jd.txt
@@ -96,7 +125,7 @@ The sample resume is fictional and deliberately imperfect against the
 sample SDE-intern JD, so the missing-skills list is long enough to be
 useful.
 
-### Web UI
+### 🌐 Web UI
 
 ```bash
 python app.py
@@ -108,7 +137,7 @@ bars, matched/missing/extra skill chips and suggestions. It uses only
 `http.server` with inline CSS — no JavaScript frameworks. Set `PORT` to
 use a different port.
 
-## Optional extras
+## 🔌 Optional Extras
 
 Install only if you want them:
 
@@ -126,7 +155,7 @@ pip install -r requirements.txt   # pypdf + pymongo
   no-op and everything else works unchanged. This is useful for tracking
   how a resume's score improves across versions.
 
-## Project structure
+## 📁 Project Structure
 
 ```
 ai-resume-analyser/
@@ -148,7 +177,7 @@ ai-resume-analyser/
 └── README.md
 ```
 
-## Testing
+## 🧪 Testing
 
 ```bash
 python -m unittest discover -s tests -v
@@ -159,7 +188,7 @@ Java/JavaScript and Node.js overlap cases), TF-IDF similarity properties,
 scoring bounds and breakdown sums, section/contact detection, suggestion
 content, JSON serialisation, the CLI, and the sample files end to end.
 
-## Interview talking points
+## 🎤 Interview Talking Points
 
 - **Why a taxonomy instead of an LLM?** Deterministic, auditable and free
   to run. Every matched skill can be traced to an alias in
@@ -181,7 +210,7 @@ content, JSON serialisation, the CLI, and the sample files end to end.
   discriminating power, so similarity is a supporting signal (25 points),
   while explicit skill coverage carries the score (60 points).
 
-## Roadmap
+## 🗺️ Roadmap
 
 - [ ] Weighted skills (required vs nice-to-have sections in the JD)
 - [ ] DOCX resume input
@@ -189,6 +218,21 @@ content, JSON serialisation, the CLI, and the sample files end to end.
 - [ ] Score history chart in the web UI when MongoDB is configured
 - [ ] Skill taxonomy loaded from JSON so non-developers can extend it
 
-## License
+## 📜 License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<div align="center">
+
+### 👩‍💻 Built by [K Reethika Reddy](https://github.com/Reethika415)
+
+🎓 B.E. Computer Science & Engineering, NMIT Bengaluru (2024–2028)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Reethika415-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Reethika415)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-k--reethika--reddy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/k-reethika-reddy)
+
+⭐ *If this project helped you, consider giving it a star!* ⭐
+
+</div>
